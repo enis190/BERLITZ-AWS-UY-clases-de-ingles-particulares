@@ -147,10 +147,10 @@
      <div class="container-fluid">
         <div class="row">
             <div class="col-md-12" style="padding:0px">
-                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/PRIV%20DSK%20UY-N.png" alt="" class="img-fluid d-none d-md-block"
+                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/Banner_desk_uy_priv.png" alt="" class="img-fluid d-none d-md-block"
                     style="width: 100%;">
                     <a href="javascript:click_section('seccion_formulario')">
-                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/PRIV%20MOB%20UY1.png" alt="" class="img-fluid d-block d-md-none w-100" style="margin-top: 35px;"></a>
+                <img src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/Priv_banner_uy_mob.png" alt="" class="img-fluid d-block d-md-none w-100" style="margin-top: 35px;"></a>
             </div>
         </div>
     </div>
@@ -199,14 +199,15 @@
     <!-- END HERO -->
 
 
-    <div class="barra_inferior_banner2" style="background-color: #0001D9;">
-        <div class="reveal_div reveal reveal_scale_2">Curso <span class="bolder">Privado</span> 100% Online <span
-                class="d-none d-sm-block">de</span>
-                <span
-                class="d-block d-sm-none">de inglés</span>
-                <img
-                src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/banner_elemento_ingles.png"
-                class=" d-none d-sm-block"></div>
+    <div class="barra_inferior_banner2" style="background-color:#3CDF86">
+        <div class="reveal_div reveal reveal_scale_2 barra_privado">
+            <span class="barra_privado__titulo">Curso <span class="bolder">Privado</span></span>
+            <span class="">
+                
+                <!-- Reemplaza el src por tu imagen "ONLINE" -->
+                <img class="barra_privado__online" src="https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/Group%201781.png" alt="Online">
+            </span>
+        </div>
     </div>
     <!--<div class="container-fluid banner_principal_temp">
         <div class="row">
@@ -1028,6 +1029,24 @@
         }
         .btn-fixed-call a .img .off .cont-off {
             background-color: #26A73A !important;
+        }
+        .barra_inferior_banner2 img.barra_privado__online {
+            width: auto;
+            height: 46px;
+            margin: 0;
+        }
+        .barra_inferior_banner2 .barra_privado__titulo {
+            color: #011BD0;
+            font-family: 'IBMPlexSans-Regular';
+            font-size: 40px;
+            padding: 0;
+        }
+        @media (max-width: 768px) {
+            .barra_privado { gap: 8px; }
+            .barra_inferior_banner2 .barra_privado__titulo { font-size: 22px; }
+            .barra_inferior_banner2 .barra_privado__metodo { font-size: 12px; padding: 6px 10px; border-radius: 8px; }
+            .barra_inferior_banner2 .barra_privado__pill { border-radius: 8px; }
+            .barra_inferior_banner2 img.barra_privado__online { height: auto; width: 55vw; max-width: 320px; margin: 0; }
         }
     </style>
     <div class="btn-fixed-call">
