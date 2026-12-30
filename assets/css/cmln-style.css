@@ -2726,7 +2726,7 @@ html, body {
   top: calc(50% + 70px);
   transform: translateY(-50%);
   z-index: 10;
-  background-image: url("https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/logramos-vector-left.png");
+  /* background-image: url("https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/logramos-vector-left.png") */;
 }
 .seccion_como_logramos .vector_right {
   width: 235px;
@@ -2736,7 +2736,7 @@ html, body {
   top: calc(50% + 70px);
   transform: translateY(-50%);
   z-index: 10;
-  background-image: url("https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/logramos-vector-right.png");
+  /* background-image: url("https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/logramos-vector-right.png") */;
 }
 .seccion_como_logramos h2 {
   font-family: "IBMPlexSans-Bold";
@@ -4006,5 +4006,481 @@ html, body {
 /* Medium devices (landscape tablets, 768px and up) */
 /* Large devices (laptops/desktops, 992px and up) */
 /* Extra large devices (large laptops and desktops, 1200px and up) */
+
+
+/* Formulario como columna fija a la derecha (tablet y desktop, 769px+).
+   La página deja libre ese ancho para que el formulario no tape nada. */
+@media (min-width: 769px) {
+    body {
+        padding-right: 380px;
+    }
+    .seccion_formulario {
+        top: 0;
+        bottom: 0;
+        right: 0;
+        left: auto;
+        width: 380px;
+        padding: 20px;
+        background-color: #00287A;
+        display: flex;
+        align-items: center;
+        overflow-y: auto;
+    }
+    .seccion_formulario .container-fluid,
+    .seccion_formulario .container-lg {
+        padding: 0;
+        max-width: none;
+    }
+    .seccion_formulario .row > div {
+        flex: 0 0 100%;
+        max-width: 100%;
+        width: 100%;
+    }
+    .seccion_formulario .txt {
+        margin-bottom: 15px;
+    }
+    .seccion_formulario .txt::before {
+        display: none;
+    }
+    .seccion_formulario .txt p.completa {
+        padding-left: 0;
+    }
+    .seccion_formulario .txt .tarjeta {
+        width: 180px;
+    }
+    /* Nombre, Apellido, Teléfono y Email: cada uno en su propia fila */
+    .seccion_formulario .c-hs-form .form-columns-2 .hs-form-field {
+        width: 100% !important;
+        float: none;
+    }
+    .seccion_formulario .c-hs-form .form-columns-2 .input,
+    .seccion_formulario .c-hs-form .form-columns-1 .input {
+        margin-right: 0 !important;
+    }
+    .seccion_formulario .c-hs-form .hs-fieldtype-intl-phone select {
+        width: 40% !important;
+        padding: 4px 8px;
+    }
+    .seccion_formulario .c-hs-form .hs-fieldtype-intl-phone input {
+        width: 57% !important;
+        float: right;
+    }
+    .seccion_formulario .c-hs-form .hs_pe_tyc_1,
+    .seccion_formulario .c-hs-form .hs_pe_tyc_2 {
+        width: 100%;
+    }
+    .seccion_formulario .c-hs-form .hs-submit {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 12px;
+    }
+    .seccion_formulario .c-hs-form .hs-submit .hs-button {
+        position: static;
+        margin-top: 0;
+    }
+    /* Elementos fijos de la derecha: se corren para no quedar debajo del formulario */
+    .seccion_menu_desktop.menu_estatico,
+    .header {
+        left: 0;
+        right: 380px;
+        width: auto;
+    }
+    .back-top { right: 410px; }
+    .c-subir, .c-msj { right: 405px; }
+    .c-wsp, .c-wsp2, .c-wsp3 { right: 400px; }
+
+    /* Footer: ya no necesita el espacio que dejaba para la barra del formulario de abajo */
+    .tyc {
+        padding-bottom: 40px;
+    }
+    .footer2 {
+        padding: 20px 25px 6px;
+    }
+    .footer {
+        padding: 6px 25px 20px;
+    }
+    .footer p,
+    .footer2 p {
+        margin: 0;
+        color: #00287A;
+    }
+
+    /* Caja blanca con borde suave en los campos */
+    .seccion_formulario .caja {
+        background-color: #ffffff;
+    }
+    .seccion_formulario .c-hs-form .hs-form-field .input input,
+    .seccion_formulario .c-hs-form .hs-form-field .input select,
+    .seccion_formulario .c-hs-form .hs-form-field .input textarea {
+        border: 1px solid #C9D6EE;
+    }
+    .seccion_formulario .c-hs-form .hs-form-field .input input:focus,
+    .seccion_formulario .c-hs-form .hs-form-field .input select:focus,
+    .seccion_formulario .c-hs-form .hs-form-field .input textarea:focus {
+        border-color: #004FEF;
+        outline: none;
+    }
+    .seccion_formulario .c-hs-form .hs-form-booleancheckbox .input input,
+    .seccion_formulario .c-hs-form .hs-fieldtype-booleancheckbox input {
+        border: 0;
+    }
+}
+
+/* Tablet (769px - 991px): columna más angosta para dejar espacio a la página */
+@media (min-width: 769px) and (max-width: 991px) {
+    body {
+        padding-right: 300px;
+    }
+    .seccion_formulario {
+        width: 300px;
+        padding: 12px;
+    }
+    .seccion_formulario .caja {
+        padding: 15px;
+    }
+    .seccion_formulario .txt p.completa {
+        font-size: 1rem;
+        line-height: 19px;
+    }
+    .seccion_formulario .txt .tarjeta {
+        width: 150px;
+    }
+    .seccion_menu_desktop.menu_estatico,
+    .header { right: 300px; }
+    .back-top { right: 330px; }
+    .c-subir, .c-msj { right: 325px; }
+    .c-wsp, .c-wsp2, .c-wsp3 { right: 320px; }
+}
+
+
+/* Ajustes de las secciones de Uruguay al ancho que deja libre el formulario.
+   "body" al inicio: para ganar a los estilos que están en index.html */
+@media (min-width: 992px) and (max-width: 1399px) {
+    body .seccion_curso h3.curso_titulo { font-size: clamp(20px, 2.2vw, 28px); }
+}
+@media (min-width: 769px) and (max-width: 991px) {
+    body .barra_metodo { gap: 6px; font-size: 18px; }
+    body .barra_inferior_banner2 .barra_metodo .barra_metodo__nube { padding: 7px 3px; }
+    body .barra_inferior_banner2 .barra_metodo .barra_metodo__pill--azul { padding: 4px 10px 5px; }
+    body .barra_inferior_banner2 .barra_metodo .barra_metodo__pill--blanco { font-size: 16px; padding: 3px 10px 4px; }
+}
+
+/* Footer de Uruguay: fondo negro, el texto va en blanco para que se lea */
+@media (min-width: 769px) {
+    .footer p { color: #FFFFFF; }
+}
+@media (min-width: 992px) and (max-width: 1399px) {
+    .seccion_menu_desktop ul { gap: 0; }
+    .seccion_menu_desktop ul li { margin-right: 0; }
+    .seccion_menu_desktop ul li a { font-size: clamp(0.62rem, 1.05vw, 0.85rem); padding: 8px 6px; white-space: nowrap; }
+}
+@media (min-width: 769px) and (max-width: 1199px) {
+    /* Beneficios del curso: uno por fila */
+    .seccion_curso .lista_items .row > div { flex: 0 0 100%; width: 100%; max-width: 100%; }
+    .seccion_curso .lista_items article img { width: 130px; }
+    .seccion_facts .seccion_facts_face { display: none; }
+    .seccion_facts .seccion_facts_hash { font-size: 22px; }
+    .seccion_facts .seccion_facts_year { font-size: 18px; }
+    .seccion_facts .seccion_facts_value { font-size: 32px; }
+    .seccion_facts .seccion_facts_text { font-size: 15px; line-height: 18px; }
+    .seccion_facts .seccion_facts_stat { gap: 8px; }
+    body .metodo_berlitz__linea { gap: 5px; }
+    body .metodo_berlitz__hablalo { font-size: 20px; }
+    body .metodo_berlitz__con { font-size: 14px; }
+    body .metodo_berlitz__pill { font-size: 17px; padding-left: 12px; padding-right: 12px; }
+}
+@media (min-width: 769px) and (max-width: 991px) {
+    body .metodo_berlitz__hablalo { font-size: 15px; padding: 6px 3px 10px; }
+    body .metodo_berlitz__con { font-size: 11px; }
+    body .metodo_berlitz__pill { font-size: 12px; padding-left: 8px; padding-right: 8px; }
+    body .seccion_beglobal--azul .row { min-height: 340px; }
+    .seccion_beglobal .container { min-height: 340px; }
+}
+@media (min-width: 1200px) and (max-width: 1399px) {
+    .seccion_curso .lista_items .row > div { flex: 0 0 100%; width: 100%; max-width: 100%; }
+}
+@media (min-width: 992px) and (max-width: 1399px) {
+    body .seccion_curso h3.curso_titulo { font-size: clamp(18px, 1.9vw, 27px); }
+    .seccion_curso .cursos_profesor_en_vivo { max-width: 100%; }
+}
+@media (min-width: 1200px) {
+    .seccion_workshop:before { left: max(85px, calc(50% - 450px)); }
+}
+@media (min-width: 769px) and (max-width: 991px) {
+    .seccion_facts .seccion_facts_hash { font-size: 15px; }
+    .seccion_facts .seccion_facts_year { font-size: 13px; }
+    .seccion_facts .seccion_facts_value { font-size: 28px; }
+}
+
+/* ===== Banner principal maquetado =====
+   Se mide en cqw (1cqw = 1% del ancho del banner) para que todo
+   escale junto en cualquier ancho. */
+.banner_priv {
+  container-type: inline-size;
+  width: 100%;
+  overflow: hidden;
+}
+.banner_priv__lienzo,
+.banner_priv_mob__lienzo {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  aspect-ratio: 3746 / 1669;
+  background: #00287A url("https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/fondo-priv.png") no-repeat left top / cover;
+  color: #ffffff;
+}
+.banner_priv__curso {
+  position: absolute;
+  left: 5.25%;
+  top: 5.2%;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-family: "IBMPlexSans-Regular";
+  font-size: 1.62cqw;
+  line-height: 1;
+  white-space: nowrap;
+  color: #ffffff;
+  z-index: 2;
+}
+.banner_priv__curso em {
+  font-family: "IBMPlexSans-BoldItalic";
+  font-style: normal;
+}
+.banner_priv__curso strong {
+  font-family: "IBMPlexSans-Bold";
+  font-weight: normal;
+}
+.banner_priv__pill {
+  display: inline-block;
+  background: #ffffff;
+  color: #0036B5;
+  font-family: "IBMPlexSans-BoldItalic";
+  font-size: 1.4em;
+  padding: 0.12em 0.5em 0.2em;
+  border-radius: 0.38em;
+}
+.banner_priv__persona {
+  position: absolute;
+  left: 6.6%;
+  top: 15%;
+  width: 52.15%;
+  height: auto;
+  z-index: 1;
+}
+.banner_priv__logo {
+  position: absolute;
+  left: 79.6%;
+  top: 5%;
+  width: 8.4%;
+  height: auto;
+  z-index: 2;
+}
+.banner_priv__mensaje {
+  position: absolute;
+  right: 17.4%;
+  top: 16.9%;
+  text-align: right;
+  z-index: 2;
+}
+.banner_priv__slogan {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: "IBMPlexSans-SemiBold";
+  font-size: 5.5cqw;
+  letter-spacing: -0.025em;
+  line-height: 0.88;
+  color: #ffffff;
+}
+.banner_priv__slogan span {
+  display: block;
+}
+.banner_priv__slogan .banner_priv__nube {
+  width: 3.5em;
+  aspect-ratio: 728 / 338;
+  margin-top: 0.16em;
+  padding-top: 0.22em;
+  text-align: center;
+  color: #004FEF;
+  background: url("https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/nube-verde.png") no-repeat center / 100% 100%;
+  transform-origin: 0 100%;
+}
+.banner_priv__tagline {
+  margin: 1.6cqw 0 0;
+  padding: 1.9cqw 0.45cqw 0 0;
+  position: relative;
+  font-family: "IBMPlexSans-Regular";
+  font-size: 1.68cqw;
+  line-height: 1.27;
+  color: #ffffff;
+}
+.banner_priv__tagline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 1cqw;
+  width: 17.5cqw;
+  height: 0.14cqw;
+  background: rgba(255, 255, 255, 0.4);
+}
+.banner_priv__tagline strong {
+  font-family: "IBMPlexSans-BoldItalic";
+  font-weight: normal;
+}
+.banner_priv__ingles {
+  display: inline-block;
+  background: #3CDF86;
+  color: #004FEF;
+  font-family: "IBMPlexSans-BoldItalic";
+  padding: 0 0.45em 0.06em 0.55em;
+  border-radius: 1em;
+  line-height: 1.2;
+  animation: banner_pulso 2.4s ease-in-out 2s infinite;
+}
+
+/* Mobile */
+.banner_priv_mob__lienzo {
+  aspect-ratio: 1146 / 2045;
+  background-position: 22% center;
+}
+.banner_priv_mob__curso {
+  left: auto;
+  right: 8%;
+  top: 11.2%;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.45em;
+  font-size: 4.85cqw;
+  line-height: 1.2;
+}
+.banner_priv_mob__curso .banner_priv__pill {
+  line-height: 1;
+}
+.banner_priv_mob__slogan {
+  position: absolute;
+  right: 6.7%;
+  top: 29.8%;
+  font-size: 12cqw;
+  z-index: 2;
+}
+.banner_priv_mob__slogan .banner_priv_mob__linea {
+  display: flex;
+  gap: 0.27em;
+}
+.banner_priv_mob__persona {
+  left: -18.2%;
+  top: auto;
+  bottom: 0;
+  width: 107%;
+}
+.banner_priv_mob__tagline {
+  position: absolute;
+  right: 9.5%;
+  top: 62.1%;
+  margin: 0;
+  padding: 2.6cqw 0.6cqw 0 0;
+  text-align: right;
+  font-size: 4.3cqw;
+  line-height: 1.22;
+  z-index: 2;
+}
+.banner_priv_mob__tagline::before {
+  width: 20cqw;
+  height: 0.35cqw;
+}
+.btn_inicia_hoy {
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  top: 86%;
+  width: 58%;
+  aspect-ratio: 607 / 190;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3.2cqw;
+  background: url("https://9068661.fs1.hubspotusercontent-na1.net/hubfs/9068661/assets/img/btn-4.png") no-repeat center / 100% 100%;
+  color: #ffffff;
+  font-family: "IBMPlexSans-Bold";
+  font-size: 6.2cqw;
+  line-height: 1;
+  text-decoration: none;
+  z-index: 3;
+}
+.btn_inicia_hoy:hover,
+.btn_inicia_hoy:focus {
+  color: #ffffff;
+  text-decoration: none;
+}
+.btn_inicia_hoy__flecha {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 6.8cqw;
+  height: 6.8cqw;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #FF5A3C;
+}
+.btn_inicia_hoy__flecha svg {
+  width: 70%;
+  height: 70%;
+  animation: banner_flecha 1.2s ease-in-out infinite;
+}
+/* el latido empieza cuando ya terminó la entrada (reveal_scale_4) */
+.btn_inicia_hoy.is_visible {
+  animation: banner_latido 2.5s ease-in-out 2.2s infinite;
+}
+@keyframes banner_pulso {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(60, 223, 134, 0.6); }
+  50% { box-shadow: 0 0 0 0.35em rgba(60, 223, 134, 0); }
+}
+@keyframes banner_flecha {
+  0%, 100% { transform: translateX(-12%); }
+  50% { transform: translateX(14%); }
+}
+@keyframes banner_latido {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .banner_priv * { animation: none !important; }
+}
+
+/* Header en celular: sin fondo azul, sobre el banner. El logo queda arriba
+   y las líneas del menú son fijas: acompañan el scroll. */
+@media (max-width: 767.98px) {
+  .header {
+    position: absolute;
+    background-color: transparent;
+  }
+  .header .container {
+    margin-top: 0 !important;
+    padding-top: 22px;
+  }
+  .header .header_logo_mob {
+    width: 110px;
+    max-width: none;
+  }
+  .header .call .btn-menu {
+    position: fixed;
+    top: 12px;
+    right: 15px;
+    width: 46px;
+    height: 46px;
+    display: flex !important;
+    color: #ffffff;
+    background-color: #00287A;
+    font-size: 1.6rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  }
+  .header .call .btn-menu span {
+    display: none;
+  }
+}
 
 /*# sourceMappingURL=cmln-style.css.map */
