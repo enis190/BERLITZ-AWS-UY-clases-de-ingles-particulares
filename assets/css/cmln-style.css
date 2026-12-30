@@ -4159,6 +4159,11 @@ html, body {
         right: calc(var(--form-lateral-w) + 25px);
     }
 
+    /* Ya sin formulario al costado: vuelve al borde derecho */
+    .c-subir.c-subir--derecha {
+        right: 25px;
+    }
+
     .c-wsp,
     .c-wsp2 {
         right: calc(var(--form-lateral-w) + 20px);

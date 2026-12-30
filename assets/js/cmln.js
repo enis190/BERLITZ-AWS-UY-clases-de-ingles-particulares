@@ -367,3 +367,31 @@ function menuEstatico(){
     });
 }
 
+
+
+// Botón "subir": oculto en el banner principal; a la derecha cuando termina el formulario lateral
+function botonSubir(){
+    const boton = document.querySelector(".c-subir");
+    const finBanner = document.querySelector(".barra_inferior_banner2");
+    if (!boton || !finBanner) return;
+
+    const formulario = document.querySelector(".layout_form .seccion_formulario");
+
+    function actualizar() {
+        boton.classList.toggle("active", finBanner.getBoundingClientRect().top <= 0);
+
+        if (formulario) {
+            // offsetHeight y bottom no dependen de la animación del botón
+            const estilo = window.getComputedStyle(boton);
+            const bordeSuperior = window.innerHeight - parseFloat(estilo.bottom) - boton.offsetHeight;
+            boton.classList.toggle("c-subir--derecha", formulario.getBoundingClientRect().bottom <= bordeSuperior);
+        }
+    }
+
+    window.addEventListener("scroll", actualizar, { passive: true });
+    window.addEventListener("resize", actualizar);
+    window.addEventListener("load", actualizar);
+    actualizar();
+}
+
+$(document).ready(botonSubir);
